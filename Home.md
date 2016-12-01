@@ -3,3 +3,4 @@
 * [[sns공유시 제목과 이미지 설정]]
 * [[radio css 변경하기]]
 * [[IE핵]]
+* [[footer 항상 bottom:0]]
