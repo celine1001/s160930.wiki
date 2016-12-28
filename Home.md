@@ -5,3 +5,4 @@
 * [[IE핵]]
 * [[footer 항상 bottom:0]]
 * [[그누보드]]
+* [[map, area]]
