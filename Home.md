@@ -6,3 +6,4 @@
 * [[footer 항상 bottom:0]]
 * [[그누보드]]
 * [[map, area]]
+* [[css크롬에서만 되게]]
