@@ -8,15 +8,16 @@ p{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
 ````
 p{
  display: -webkit-box;
- display: -ms-flexbox;
- display: box;
- margin-top:1px;
- max-height:80px;
- overflow:hidden;
- vertical-align:top;
- text-overflow: ellipsis;
- word-break:break-all;
- -webkit-box-orient:vertical;
- -webkit-line-clamp:3;
+display: -ms-flexbox;
+display: box;
+max-height:44px;
+overflow:hidden;
+vertical-align:top;
+text-overflow: ellipsis;
+white-space: normal; 
+word-break:break-all;
+word-wrap: break-word; 
+-webkit-box-orient:vertical;
+-webkit-line-clamp:2;
 }
 ````
